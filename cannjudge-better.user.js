@@ -3,14 +3,14 @@
 // @namespace    https://github.com/Jiuxiao-yunwai/CannJudge-Better
 // @version      2.9
 // @description  提升 CannJudge 评测体验：自动计算倍数与得分、高区分度颜色提示、全列排序、实验数据一键导出（Excel 友好）。
-// @author       Jiuxiao & Gemini
+// @author       Jiuxiao
 // @match        *://cannjudge.cn/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=cannjudge.cn
 // @grant        none
 // @run-at       document-idle
 // @license      MIT
-// @updateURL    https://raw.githubusercontent.com/Jiuxiao-yunwai/CannJudge-Better/main/cannjudge-better.user.js
-// @downloadURL  https://raw.githubusercontent.com/Jiuxiao-yunwai/CannJudge-Better/main/cannjudge-better.user.js
+// @updateURL    https://github.com/Jiuxiao-yunwai/CannJudge-Better/raw/refs/heads/main/cannjudge-better.user.js
+// @downloadURL  https://github.com/Jiuxiao-yunwai/CannJudge-Better/raw/refs/heads/main/cannjudge-better.user.js
 // ==/UserScript==
 
 (function() {
